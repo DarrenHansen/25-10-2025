@@ -4,7 +4,8 @@ const database = async () => {
     try {
         console.log("Connecting to the database...");
 
-        const response = await mongoose.connect("");
+        const response = await mongoose.connect("mongodb://127.0.0.1:27017/?directConnection=true&serverSelectionTimeoutMS=2000&appName=mongosh+2.5.8")
+        
 
         console.log("Database connected:");
         
